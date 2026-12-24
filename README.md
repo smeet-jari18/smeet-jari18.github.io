@@ -9,10 +9,11 @@ smeet-portfolio/
 ├── css/style.css       ← all design (colors, fonts, layout, animations)
 ├── js/config.js        ← ⭐ YOUR LINKS: edit this file first
 ├── js/main.js          ← interactions (clock, island navbar, avatar eyes, form...)
+├── js/hero-rot.js      ← rotating hero sentences (type → hold → delete → loop)
 └── assets/
     ├── fonts/          ← Instrument Serif, Manrope, JetBrains Mono, Caveat
     ├── img/            ← photos, avatar, favicon, social share image
-    └── cv/             ← put your CV PDF here
+    └── cv/             ← CV PDF (Download CV / Resume links)
 ```
 
 ---

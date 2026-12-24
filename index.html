@@ -24,7 +24,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/instrument-serif-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/manrope-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=56">
+  <link rel="stylesheet" href="css/style.css?v=58">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -242,6 +242,13 @@
         <span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></span>
         <span class="pop" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></span>
       </div>
+    </div>
+
+    <!-- Main headline + rotating sentences (image-4 style) -->
+    <div class="hero__statement" data-reveal>
+      <p class="hero__statement-h">Building practical digital solutions through code, creativity, and continuous learning.</p>
+      <p class="hero__rot" id="rotLine" aria-hidden="true"><span id="rotTyped"></span><span class="rot-cursor"></span><span class="hero__rot-measure" id="rotMeasure"></span></p>
+      <ul class="sr-only" id="allLines"></ul>
     </div>
   </section>
 
@@ -710,7 +717,8 @@
 
 <p class="sr-only" id="liveRegion" role="status" aria-live="polite"></p>
 
-<script src="js/config.js?v=56"></script>
+<script src="js/config.js?v=57"></script>
 <script src="js/main.js?v=56"></script>
+<script src="js/hero-rot.js?v=57"></script>
 </body>
 </html>

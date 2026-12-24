@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   email: "jariwalasmeet8@gmail.com",
 
   // WhatsApp number WITH country code, digits only. Example: "919876543210"
-  whatsapp: "",
+  whatsapp: "916359784583",
   whatsappMessage: "Hi Smeet! I saw your portfolio and would love to connect.",
 
   // Full profile URLs
@@ -19,7 +19,7 @@ window.SITE_CONFIG = {
 
   // Put your CV PDF inside assets/cv/ and write its path here.
   // Example: "assets/cv/Smeet-Jariwala-CV.pdf"
-  cv: "",
+  cv: "assets/cv/Smeet_Jariwala_Resume_Final.pdf",
 
   // Project links (live demo / GitHub repo / case study)
   projects: {

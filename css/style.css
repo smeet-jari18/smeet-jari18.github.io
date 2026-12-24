@@ -1214,3 +1214,69 @@ html.theme-anim body,html.theme-anim body *:not(.island):not(.island *),html.the
 .project__wip{display:inline-flex;align-items:center;gap:6px;color:#8A5E0C}
 .project__wip::before{content:"";width:6px;height:6px;border-radius:50%;background:#D9A23B;box-shadow:0 0 0 3px rgba(217,162,59,.18)}
 html[data-theme="dark"] .project__wip{color:#E0B45E}
+
+/* =========================================================
+   HERO ROTATING SENTENCES  (type → hold → delete → loop)
+   Har sentence ka apna unique color; light/dark dono mein
+   readable shades CSS variables se.
+   ========================================================= */
+:root{
+  --c1:#C2410C;  /* orange */
+  --c2:#6D28D9;  /* purple */
+  --c3:#0F766E;  /* teal   */
+  --c4:#BE185D;  /* pink   */
+  --c5:#0369A1;  /* sky    */
+  --c6:#8F5E00;  /* gold   */
+}
+html[data-theme="dark"]{
+  --c1:#FB923C;  /* orange */
+  --c2:#A78BFA;  /* purple */
+  --c3:#2DD4BF;  /* teal   */
+  --c4:#F472B6;  /* pink   */
+  --c5:#38BDF8;  /* sky    */
+  --c6:#FACC15;  /* yellow */
+}
+
+.hero__rot{
+  position:relative;
+  height:40px;                    /* fixed: typing ke dauran layout na hile */
+  display:flex;align-items:center;
+  margin-top:10px;
+  font-family:var(--mono);
+  font-size:21px;font-weight:700;line-height:1.5;
+  letter-spacing:-.01em;
+  white-space:nowrap;             /* hamesha EK line */
+  color:var(--c1);
+  overflow:visible;
+}
+.rot-cursor{
+  display:inline-block;width:.5em;height:1.05em;margin-left:3px;
+  vertical-align:-.16em;
+  background:currentColor;        /* cursor bhi sentence ka color lega */
+  animation:rotBlink 1s steps(1) infinite;
+}
+@keyframes rotBlink{50%{opacity:0}}
+.hero__rot-measure{
+  position:absolute;left:-9999px;top:0;
+  visibility:hidden;pointer-events:none;
+}
+@media (max-width:560px){
+  /* phone par patli (sans) font + chhota size: lambi sentence bhi ek line mein */
+  .hero__rot{font-family:var(--sans);font-size:17px;height:32px;letter-spacing:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  .rot-cursor{animation:none}
+}
+
+/* ---------- Hero statement: main headline + rotating line ---------- */
+.hero__statement{grid-column:1/-1;max-width:1000px;margin-top:clamp(24px,4vw,60px)}
+.hero__statement-h{
+  font-family:var(--sans);
+  font-size:clamp(26px,3.7vw,46px);
+  font-weight:800;
+  line-height:1.16;
+  letter-spacing:-.024em;
+  color:var(--ink);
+  text-wrap:balance;
+}
+.hero__statement .hero__rot{margin-top:clamp(14px,2vw,26px)}
