@@ -34,7 +34,7 @@ window.SITE_CONFIG = {
   // To receive messages directly in your inbox, create a free form at https://formspree.io,
   // then paste its endpoint here, e.g. "https://formspree.io/f/abcdwxyz".
   // If left empty, the form opens the visitor's email app with the message pre-filled.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/mwlbavpv",
 
   // CONNECT PARTICLES (little particles moving with the planets in the solar system)
   //   "loop"  = switches A → B → C → A … by itself (default)
