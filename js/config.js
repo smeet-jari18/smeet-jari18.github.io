@@ -67,6 +67,9 @@ window.SITE_CONFIG = {
   // Leave the list empty [] to hide the whole strip.
   momentsSpeed: 52,   // pixels per second (40 = slower, 70 = faster)
   moments: [
+    { photo: "assets/moments/school-life-last.jpg", full: "assets/moments/school-life-last.jpg",
+      caption: "Last school photo", place: "Gnan Sarita School", wide: true,
+      story: "The last photo of my school life — standing with my classmates in front of our school." },
     { photo: "assets/moments/hackcult-team.jpg", full: "assets/moments/hackcult-team-full.jpg",
       caption: "We won!", place: "HackCult '26 · IIT GN", wide: true,
       story: "Our four-member team at IIT Gandhinagar, 1st Runner-up at HackCult '26 with LiFE Mitra Gujarat." },
