@@ -289,3 +289,11 @@ Logos are the real brand logos (Simple Icons, free to use). They are dark by def
 ## Changelog v56
 - Work: added **Blood Bridge** as project 05 (poster `assets/img/projects/bloodbridge.jpg` + `-960.jpg`, link in `js/config.js` → `projects.bloodbridge`). It is marked **In progress**: the front-end prototype is built, the backend is still pending.
 - Work layout pattern: full-width row (01 LiFE Mitra) → three columns (02–04) → full-width row (05 Blood Bridge). For a new project, keep the pattern: the next three go in columns (plain `project`), then the next one is a full-width row (`project project--featured`).
+
+## Changelog v57
+- **Rotating hero sentences** — new `js/hero-rot.js`: six one-liners type → hold → delete → loop. Each sentence has its own colour via `--c1 … --c6` in `css/style.css`, with a light shade and a dark shade so both themes stay readable. The line auto-fits so it never wraps, respects `prefers-reduced-motion`, and all six sentences are exposed to screen readers (`#allLines`).
+- **WhatsApp + CV live** — `js/config.js`: `whatsapp: "916359784583"` (WhatsApp planet opens `wa.me/…`) and `cv: "assets/cv/Smeet_Jariwala_Resume_Final.pdf"` (Resume planet downloads the PDF). The PDF lives in `assets/cv/`.
+
+## Changelog v58
+- **Hero statement block** — the main headline ("Building practical digital solutions through code, creativity, and continuous learning.") and the rotating line now sit in a full-width block (`grid-column: 1/-1`) below the status line, so the top of the hero stays clean and the headline fills the space above the scroll cue.
+- CSS served as `style.css?v=58`.
