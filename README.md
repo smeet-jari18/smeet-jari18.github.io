@@ -21,7 +21,7 @@
   <img src="assets/img/readme-hero-light.jpg" alt="Portfolio hero — light mode" width="860">
 </p>
 <p align="center">
-  <a href="assets/img/readme-hero-dark.jpg">🌙 Click here for the dark-mode hero</a>
+  <img src="assets/img/readme-hero-dark.jpg" alt="Portfolio hero — dark mode" width="860">
 </p>
 
 ## ✨ What makes it different
